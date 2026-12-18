@@ -1,36 +1,42 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Khalid&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Student%20%7C%20Learning%20by%20building&descAlignY=58&descSize=20" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=IT+student+at+University+of+Hail;Exploring+networking%2C+systems+and+web;Learning+Python%2C+Linux+and+Git" alt="Typing SVG" />
+```text
+╔══════════════════════════════════════════════════════════════╗
+║  khalid@hail:~$ cat profile.sh                               ║
+║  Role   : IT Student (Associate Degree track)                ║
+║  School : University of Hail                                 ║
+║  Focus  : Exploring tech · Learning by building              ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
 </div>
 
----
+## About
 
-## 🧠 About
-- 🎓 Studying Information Technology (Associate Degree track)
-- 🔭 Exploring: Networking · Operating Systems · Web · Databases
-- 🌱 Currently learning Python, Linux and Git
+- Studying Information Technology (Associate Degree track) at University of Hail
+- Exploring networking, operating systems, databases, and web
+- **Familiar with:** Java · C++ · HTML · Visual Basic
+- **Currently learning:** Python · Linux · Git
 
-## 💻 Tech
+## Projects
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,cpp,html,css,vbnet&theme=dark" /><br>
-<img src="https://skillicons.dev/icons?i=py,linux,git&theme=dark" />
-</p>
+- [**GlassKeyboard**](https://github.com/bnsasf/GlassKeyboard): early-stage Android keyboard experiment ("liquid glass" style, Kotlin) with GitHub Actions APK builds
 
-**Familiar with:** Java · C++ · HTML · Visual Basic
-**Currently learning:** Python · Linux · Git
-
-## 🚀 Projects
-
-- [**GlassKeyboard**](https://github.com/bnsasf/GlassKeyboard): a custom "liquid glass" style Android keyboard (Kotlin)
-
-## 📚 Coursework
+## Coursework
 
 Computer Networks · Operating Systems · Databases · Computer Organization · Digital Logic · Algorithms · Discrete Structures
 
+## Roadmap
+
+- Add a README with screenshots for GlassKeyboard
+- Publish 1–2 more repositories after the semester and link them under Projects
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
+
+```text
+khalid@hail:~$ cat profile.txt
+IT Student (Associate Degree track) · University of Hail
+Still learning · Exploring tech by building
+```
+
 </div>
