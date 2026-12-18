@@ -1,9 +1,10 @@
-<h1 align="center">Hi, I'm Khalid 👋</h1>
+<div align="center">
 
-<p align="center">
-IT student at the University of Hail, Saudi Arabia.<br>
-Exploring different areas of tech and learning by building.
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Khalid&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Student%20%7C%20Learning%20by%20building&descAlignY=58&descSize=20" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=IT+student+at+University+of+Hail;Exploring+networking%2C+systems+and+web;Learning+Python%2C+Linux+and+Git" alt="Typing SVG" />
+
+</div>
 
 ---
 
@@ -11,22 +12,21 @@ Exploring different areas of tech and learning by building.
 - 🎓 Studying Information Technology (Associate Degree track)
 - 🔭 Exploring: Networking · Operating Systems · Web · Databases
 - 🌱 Currently learning Python, Linux and Git
-- 🤝 Open to internships and training opportunities
 
-## 💻 Languages & Tech
+## 💻 Tech
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Visual Basic](https://img.shields.io/badge/Visual_Basic-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python_(learning)-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_(learning)-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git_(learning)-F05032?style=flat-square&logo=git&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=java,cpp,html,css,vbnet&theme=dark" /><br>
+<img src="https://skillicons.dev/icons?i=py,linux,git&theme=dark" />
+</p>
+
+**Familiar with:** Java · C++ · HTML · Visual Basic
+**Currently learning:** Python · Linux · Git
 
 ## 📚 Coursework
 
 Computer Networks · Operating Systems · Databases · Computer Organization · Digital Logic · Algorithms · Discrete Structures
 
-## 📫 Contact
-
-- Email: your-email@example.com
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
+</div>
