@@ -23,6 +23,10 @@
 **Familiar with:** Java · C++ · HTML · Visual Basic
 **Currently learning:** Python · Linux · Git
 
+## 🚀 Projects
+
+- [**GlassKeyboard**](https://github.com/bnsasf/GlassKeyboard): a custom "liquid glass" style Android keyboard (Kotlin)
+
 ## 📚 Coursework
 
 Computer Networks · Operating Systems · Databases · Computer Organization · Digital Logic · Algorithms · Discrete Structures
