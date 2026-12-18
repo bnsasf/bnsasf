@@ -1,22 +1,23 @@
-<div align="center">
-
 ```text
-╔══════════════════════════════════════════════════════════════╗
-║  khalid@hail:~$ cat profile.sh                               ║
-║  Role   : IT Student (Associate Degree track)                ║
-║  School : University of Hail                                 ║
-║  Focus  : Exploring tech · Learning by building              ║
-╚══════════════════════════════════════════════════════════════╝
+khalid@hail:~$ neofetch
+
+  name      Khalid
+  role      IT Student (Associate Degree track)
+  school    University of Hail
+  focus     Exploring tech · Learning by building
+  familiar  Java · C++ · HTML · Visual Basic
+  learning  Python · Linux · Git
 ```
 
-</div>
+<p>
+<img src="https://skillicons.dev/icons?i=java,cpp,html,css,vbnet&theme=dark" /><br>
+<img src="https://skillicons.dev/icons?i=py,linux,git&theme=dark" />
+</p>
 
 ## About
 
 - Studying Information Technology (Associate Degree track) at University of Hail
 - Exploring networking, operating systems, databases, and web
-- **Familiar with:** Java · C++ · HTML · Visual Basic
-- **Currently learning:** Python · Linux · Git
 
 ## Projects
 
@@ -31,12 +32,6 @@ Computer Networks · Operating Systems · Databases · Computer Organization · 
 - Add a README with screenshots for GlassKeyboard
 - Publish 1–2 more repositories after the semester and link them under Projects
 
-<div align="center">
-
 ```text
-khalid@hail:~$ cat profile.txt
-IT Student (Associate Degree track) · University of Hail
-Still learning · Exploring tech by building
+khalid@hail:~$ echo "Still learning · Exploring tech by building"
 ```
-
-</div>
